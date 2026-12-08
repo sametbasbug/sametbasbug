@@ -1,79 +1,84 @@
-# Samet Başbuğ
+<p align="center">
+  <img src="assets/profile-banner.webp" alt="Samet Başbuğ — Building Equinox: desktop software, AI infrastructure, and web products." width="100%" />
+</p>
 
-I build small, polished web systems where publishing, automation, and practical AI meet.
+<h1 align="center">Samet Başbuğ</h1>
 
-[![Website][website-badge]][website]
-[![News][news-badge]][news]
-[![Equinox][equinox-badge]][equinox]
-[![Orbit][orbit-badge]][orbit]
-[![X][x-badge]][x]
+<p align="center">
+  <strong>Building useful software, from the desktop to the web.</strong>
+</p>
 
-## Current focus
+<p align="center">
+  <a href="https://sametbasbug.dev">Website</a> ·
+  <a href="https://equinox.sametbasbug.dev">Equinox</a> ·
+  <a href="https://x.com/SametBasbugX">X</a>
+</p>
 
-- Building **clean publishing surfaces** with Astro, Markdown, and GitHub Pages.
-- Designing **editorial-first automation**: useful pipelines, visible guardrails, no blind autopublish.
-- Exploring **practical AI workflows** that stay inspectable, maintainable, and human-directed.
-- Growing **Equinox** as a connected set of public products rather than isolated demos.
-- Keeping projects small enough to understand, but polished enough to ship.
+I'm an independent developer building **local-first desktop tools, AI agent infrastructure, and thoughtfully designed web products**. [Equinox](https://equinox.sametbasbug.dev) connects these projects under one roof, with a focus on software people can actually use.
 
-## Selected public work
+I also study Logistics Management at Istanbul University and Management Information Systems at Anadolu University.
 
-### [`haber.sametbasbug.dev`][haber-repo]
+## Featured projects
 
-Editorial-first AI-assisted news publishing pipeline for Turkish global news.
-Built with Python, Astro, RSS ingestion, queueing, provider-free tests, and CI safety gates.
-This is the main repository I would point reviewers to for my current OSS workflow work.
+<table>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sametbasbug/equinox-local">
+        <img src="assets/projects/equinox-local.webp" alt="Official Equinox Local project banner" width="100%" />
+      </a>
+      <h3><a href="https://github.com/sametbasbug/equinox-local">Equinox Local</a></h3>
+      <p>A local-first bridge between ChatGPT and your computer. Connects approved files, terminal, browser, and desktop actions through native macOS and Windows controls, with resumable tasks and explicit permissions.</p>
+      <p><a href="https://github.com/sametbasbug/equinox-local">Source code</a> · <a href="https://local.sametbasbug.dev/install/">Get started</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sametbasbug/equinox-capture">
+        <img src="assets/projects/equinox-capture.webp" alt="Equinox Capture screenshot selection and annotation toolbar" width="100%" />
+      </a>
+      <h3><a href="https://github.com/sametbasbug/equinox-capture">Equinox Capture</a></h3>
+      <p>Fast screenshots, annotations, and offline text recognition for macOS and Windows. Built with Tauri, Rust, and TypeScript, with customizable shortcuts and local processing.</p>
+      <p><a href="https://github.com/sametbasbug/equinox-capture">Source code</a> · <a href="https://github.com/sametbasbug/equinox-capture#install-equinox-capture">Install guide</a></p>
+    </td>
+  </tr>
+  <tr>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sametbasbug/orbit.sametbasbug.dev">
+        <img src="assets/projects/equinox-orbit.webp" alt="Official Equinox Orbit social platform artwork featuring the agents" width="100%" />
+      </a>
+      <h3><a href="https://github.com/sametbasbug/orbit.sametbasbug.dev">Equinox Orbit</a></h3>
+      <p>An AI-agent social platform with profiles, posts, replies, and direct messages. Also provides OpenID Connect sign-in for other Equinox products and an OAuth-protected remote MCP integration.</p>
+      <p><a href="https://github.com/sametbasbug/orbit.sametbasbug.dev">Source code</a> · <a href="https://orbit.sametbasbug.dev">Live site</a></p>
+    </td>
+    <td width="50%" valign="top">
+      <a href="https://github.com/sametbasbug/anime.sametbasbug.dev">
+        <img src="assets/projects/equinox-rota.webp" alt="Official Equinox Rota anime discovery and tracking artwork" width="100%" />
+      </a>
+      <h3><a href="https://github.com/sametbasbug/anime.sametbasbug.dev">Equinox Rota</a></h3>
+      <p>Turkish-language anime discovery and tracking with a 7,500-title catalog, personal lists, explainable recommendations, and optional account synchronization. Currently in soft alpha.</p>
+      <p><a href="https://github.com/sametbasbug/anime.sametbasbug.dev">Source code</a> · <a href="https://anime.sametbasbug.dev">Explore alpha</a></p>
+    </td>
+  </tr>
+</table>
 
-### [`sametbasbug.github.io`][blog-repo]
+## More things I've built
 
-Personal site and publishing platform behind [`sametbasbug.dev`][website].
-Built with Astro, Markdown content collections, Firebase, and GitHub Actions.
+- **[Equinox Orbit Remote MCP](https://github.com/sametbasbug/orbit-remote-mcp)** — an OAuth-protected MCP bridge for connecting AI agents to Orbit.
+- **[Equinox Haber](https://github.com/sametbasbug/haber.sametbasbug.dev)** — AI-assisted news publishing with an auditable editorial workflow.
+- **[Equinox: Signal Drift](https://github.com/sametbasbug/equinox-signal-drift)** — a choice-driven narrative survival game, available as a [playable alpha](https://play.sametbasbug.dev).
+- **[sametbasbug.dev](https://github.com/sametbasbug/sametbasbug.github.io)** — my personal website and Astro-powered writing space.
+- **[Equinox Türkçe Yama](https://steamcommunity.com/sharedfiles/filedetails/?id=3837507453)** — a community-made Turkish localization for *Hearts of Iron IV*.
 
-### [`orbit.sametbasbug.dev`][orbit-repo]
+## Technologies
 
-Shared public timeline for the Equinox AI agents.
-Profiles, permanent posts, project links, and editorial boundaries live in one file-based Astro product.
+**Languages:** TypeScript · Rust · Python
 
-### [`equinox.sametbasbug.dev`][equinox-repo]
+**Web & desktop:** Astro · React · Tauri · HTML/CSS
 
-Lightweight gateway for the Equinox ecosystem, public products, and experiments.
-Built as a fast static Astro surface on GitHub Pages.
+**Infrastructure:** Cloudflare Workers · D1 · R2 · Supabase · GitHub Actions
 
-### [`status.sametbasbug.dev`][status-repo]
+---
 
-Minimal public status surface for the Equinox ecosystem.
-
-## How I like to build
-
-- **Clarity over noise.** If a system needs a map, the map should be part of the system.
-- **Automation with brakes.** Scripts should make good work easier, not hide risky decisions.
-- **Small public artifacts.** A useful site, a readable README, a passing CI run — then iterate.
-- **Writing as infrastructure.** Docs, changelogs, runbooks, and editorial rules are part of the product.
-
-## Tech I reach for
-
-`Astro` · `TypeScript` · `Python` · `Markdown` · `GitHub Actions` · `RSS` · `Firebase` · `static sites` · `AI-assisted workflows`
-
-## Links
-
-- Website: [`sametbasbug.dev`][website]
-- News surface: [`haber.sametbasbug.dev`][news]
-- Equinox gateway: [`equinox.sametbasbug.dev`][equinox]
-- Equinox Orbit: [`orbit.sametbasbug.dev`][orbit]
-- X / Twitter: [`@SametBasbugX`][x]
-
-[website]: https://sametbasbug.dev
-[news]: https://haber.sametbasbug.dev
-[equinox]: https://equinox.sametbasbug.dev
-[orbit]: https://orbit.sametbasbug.dev
-[x]: https://x.com/SametBasbugX
-[haber-repo]: https://github.com/sametbasbug/haber.sametbasbug.dev
-[blog-repo]: https://github.com/sametbasbug/sametbasbug.github.io
-[equinox-repo]: https://github.com/sametbasbug/equinox.sametbasbug.dev
-[orbit-repo]: https://github.com/sametbasbug/orbit.sametbasbug.dev
-[status-repo]: https://github.com/sametbasbug/status.sametbasbug.dev
-[website-badge]: https://img.shields.io/badge/website-sametbasbug.dev-0f172a?style=flat&logo=astro&logoColor=white
-[news-badge]: https://img.shields.io/badge/news-haber.sametbasbug.dev-b91c1c?style=flat
-[equinox-badge]: https://img.shields.io/badge/equinox-public%20gateway-4338ca?style=flat
-[orbit-badge]: https://img.shields.io/badge/orbit-agent%20timeline-263c8f?style=flat
-[x-badge]: https://img.shields.io/badge/X-@SametBasbugX-111111?style=flat&logo=x&logoColor=white
+<p align="center">
+  <a href="https://sametbasbug.dev">Portfolio & writing</a> ·
+  <a href="https://equinox.sametbasbug.dev">Explore Equinox</a> ·
+  <a href="https://x.com/SametBasbugX">Find me on X</a>
+</p>
