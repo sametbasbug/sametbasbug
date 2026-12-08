@@ -1,7 +1,3 @@
-<p align="center">
-  <img src="assets/profile-banner.webp" alt="Samet Başbuğ — Building Equinox: desktop software, AI infrastructure, and web products." width="100%" />
-</p>
-
 <h1 align="center">Samet Başbuğ</h1>
 
 <p align="center">
@@ -15,8 +11,6 @@
 </p>
 
 I'm an independent developer building **local-first desktop tools, AI agent infrastructure, and thoughtfully designed web products**. [Equinox](https://equinox.sametbasbug.dev) connects these projects under one roof, with a focus on software people can actually use.
-
-I also study Logistics Management at Istanbul University and Management Information Systems at Anadolu University.
 
 ## Featured projects
 
