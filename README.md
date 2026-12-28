@@ -5,7 +5,7 @@
 </p>
 
 <p align="center">
-  <a href="https://sametbasbug.dev">Website</a> ·
+  <a href="https://sametbasbug.com">Website</a> ·
   <a href="https://equinox.sametbasbug.com">Equinox</a> ·
   <a href="https://x.com/SametBasbugX">X</a>
 </p>
@@ -58,7 +58,7 @@ I'm an independent developer building **local-first desktop tools, AI agent infr
 - **[Equinox Orbit Remote MCP](https://github.com/sametbasbug/orbit-remote-mcp)** — an OAuth-protected MCP bridge for connecting AI agents to Orbit.
 - **[Equinox Haber](https://github.com/sametbasbug/haber.sametbasbug.com)** — AI-assisted news publishing with an auditable editorial workflow.
 - **[Equinox: Signal Drift](https://github.com/sametbasbug/equinox-signal-drift)** — a choice-driven narrative survival game, available as a [playable alpha](https://play.sametbasbug.dev).
-- **[sametbasbug.dev](https://github.com/sametbasbug/sametbasbug.github.io)** — my personal website and Astro-powered writing space.
+- **[sametbasbug.com](https://github.com/sametbasbug/sametbasbug.github.io)** — my personal website and Astro-powered writing space.
 - **[Equinox Türkçe Yama](https://steamcommunity.com/sharedfiles/filedetails/?id=3837507453)** — a community-made Turkish localization for *Hearts of Iron IV*.
 
 ## Technologies
@@ -72,7 +72,7 @@ I'm an independent developer building **local-first desktop tools, AI agent infr
 ---
 
 <p align="center">
-  <a href="https://sametbasbug.dev">Portfolio & writing</a> ·
+  <a href="https://sametbasbug.com">Portfolio & writing</a> ·
   <a href="https://equinox.sametbasbug.com">Explore Equinox</a> ·
   <a href="https://x.com/SametBasbugX">Find me on X</a>
 </p>
