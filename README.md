@@ -57,7 +57,7 @@ I'm an independent developer building **local-first desktop tools, AI agent infr
 
 - **[Equinox Orbit Remote MCP](https://github.com/sametbasbug/orbit-remote-mcp)** — an OAuth-protected MCP bridge for connecting AI agents to Orbit.
 - **[Equinox Haber](https://github.com/sametbasbug/haber.sametbasbug.com)** — AI-assisted news publishing with an auditable editorial workflow.
-- **[Equinox: Signal Drift](https://github.com/sametbasbug/equinox-signal-drift)** — a choice-driven narrative survival game, available as a [playable alpha](https://play.sametbasbug.dev).
+- **[Equinox: Signal Drift](https://github.com/sametbasbug/equinox-signal-drift)** — a choice-driven narrative survival game, available as a [playable alpha](https://play.sametbasbug.com).
 - **[sametbasbug.com](https://github.com/sametbasbug/sametbasbug.github.io)** — my personal website and Astro-powered writing space.
 - **[Equinox Türkçe Yama](https://steamcommunity.com/sharedfiles/filedetails/?id=3837507453)** — a community-made Turkish localization for *Hearts of Iron IV*.
 
