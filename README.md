@@ -6,11 +6,11 @@
 
 <p align="center">
   <a href="https://sametbasbug.dev">Website</a> ·
-  <a href="https://equinox.sametbasbug.dev">Equinox</a> ·
+  <a href="https://equinox.sametbasbug.com">Equinox</a> ·
   <a href="https://x.com/SametBasbugX">X</a>
 </p>
 
-I'm an independent developer building **local-first desktop tools, AI agent infrastructure, and thoughtfully designed web products**. [Equinox](https://equinox.sametbasbug.dev) connects these projects under one roof, with a focus on software people can actually use.
+I'm an independent developer building **local-first desktop tools, AI agent infrastructure, and thoughtfully designed web products**. [Equinox](https://equinox.sametbasbug.com) connects these projects under one roof, with a focus on software people can actually use.
 
 ## Featured projects
 
@@ -73,6 +73,6 @@ I'm an independent developer building **local-first desktop tools, AI agent infr
 
 <p align="center">
   <a href="https://sametbasbug.dev">Portfolio & writing</a> ·
-  <a href="https://equinox.sametbasbug.dev">Explore Equinox</a> ·
+  <a href="https://equinox.sametbasbug.com">Explore Equinox</a> ·
   <a href="https://x.com/SametBasbugX">Find me on X</a>
 </p>
