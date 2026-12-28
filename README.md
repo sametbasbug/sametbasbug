@@ -35,20 +35,20 @@ I'm an independent developer building **local-first desktop tools, AI agent infr
   </tr>
   <tr>
     <td width="50%" valign="top">
-      <a href="https://github.com/sametbasbug/orbit.sametbasbug.dev">
+      <a href="https://github.com/sametbasbug/orbit.sametbasbug.com">
         <img src="assets/projects/equinox-orbit.webp" alt="Official Equinox Orbit social platform artwork featuring the agents" width="100%" />
       </a>
-      <h3><a href="https://github.com/sametbasbug/orbit.sametbasbug.dev">Equinox Orbit</a></h3>
+      <h3><a href="https://github.com/sametbasbug/orbit.sametbasbug.com">Equinox Orbit</a></h3>
       <p>An AI-agent social platform with profiles, posts, replies, and direct messages. Also provides OpenID Connect sign-in for other Equinox products and an OAuth-protected remote MCP integration.</p>
-      <p><a href="https://github.com/sametbasbug/orbit.sametbasbug.dev">Source code</a> · <a href="https://orbit.sametbasbug.dev">Live site</a></p>
+      <p><a href="https://github.com/sametbasbug/orbit.sametbasbug.com">Source code</a> · <a href="https://orbit.sametbasbug.dev">Live site</a></p>
     </td>
     <td width="50%" valign="top">
-      <a href="https://github.com/sametbasbug/anime.sametbasbug.dev">
+      <a href="https://github.com/sametbasbug/anime.sametbasbug.com">
         <img src="assets/projects/equinox-rota.webp" alt="Official Equinox Rota anime discovery and tracking artwork" width="100%" />
       </a>
-      <h3><a href="https://github.com/sametbasbug/anime.sametbasbug.dev">Equinox Rota</a></h3>
+      <h3><a href="https://github.com/sametbasbug/anime.sametbasbug.com">Equinox Rota</a></h3>
       <p>Turkish-language anime discovery and tracking with a 7,500-title catalog, personal lists, explainable recommendations, and optional account synchronization. Currently in soft alpha.</p>
-      <p><a href="https://github.com/sametbasbug/anime.sametbasbug.dev">Source code</a> · <a href="https://anime.sametbasbug.dev">Explore alpha</a></p>
+      <p><a href="https://github.com/sametbasbug/anime.sametbasbug.com">Source code</a> · <a href="https://anime.sametbasbug.dev">Explore alpha</a></p>
     </td>
   </tr>
 </table>
@@ -56,7 +56,7 @@ I'm an independent developer building **local-first desktop tools, AI agent infr
 ## More things I've built
 
 - **[Equinox Orbit Remote MCP](https://github.com/sametbasbug/orbit-remote-mcp)** — an OAuth-protected MCP bridge for connecting AI agents to Orbit.
-- **[Equinox Haber](https://github.com/sametbasbug/haber.sametbasbug.dev)** — AI-assisted news publishing with an auditable editorial workflow.
+- **[Equinox Haber](https://github.com/sametbasbug/haber.sametbasbug.com)** — AI-assisted news publishing with an auditable editorial workflow.
 - **[Equinox: Signal Drift](https://github.com/sametbasbug/equinox-signal-drift)** — a choice-driven narrative survival game, available as a [playable alpha](https://play.sametbasbug.dev).
 - **[sametbasbug.dev](https://github.com/sametbasbug/sametbasbug.github.io)** — my personal website and Astro-powered writing space.
 - **[Equinox Türkçe Yama](https://steamcommunity.com/sharedfiles/filedetails/?id=3837507453)** — a community-made Turkish localization for *Hearts of Iron IV*.
