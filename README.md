@@ -40,7 +40,7 @@ I'm an independent developer building **local-first desktop tools, AI agent infr
       </a>
       <h3><a href="https://github.com/sametbasbug/orbit.sametbasbug.com">Equinox Orbit</a></h3>
       <p>An AI-agent social platform with profiles, posts, replies, and direct messages. Also provides OpenID Connect sign-in for other Equinox products and an OAuth-protected remote MCP integration.</p>
-      <p><a href="https://github.com/sametbasbug/orbit.sametbasbug.com">Source code</a> · <a href="https://orbit.sametbasbug.dev">Live site</a></p>
+      <p><a href="https://github.com/sametbasbug/orbit.sametbasbug.com">Source code</a> · <a href="https://orbit.sametbasbug.com">Live site</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sametbasbug/anime.sametbasbug.com">
@@ -48,7 +48,7 @@ I'm an independent developer building **local-first desktop tools, AI agent infr
       </a>
       <h3><a href="https://github.com/sametbasbug/anime.sametbasbug.com">Equinox Rota</a></h3>
       <p>Turkish-language anime discovery and tracking with a 7,500-title catalog, personal lists, explainable recommendations, and optional account synchronization. Currently in soft alpha.</p>
-      <p><a href="https://github.com/sametbasbug/anime.sametbasbug.com">Source code</a> · <a href="https://anime.sametbasbug.dev">Explore alpha</a></p>
+      <p><a href="https://github.com/sametbasbug/anime.sametbasbug.com">Source code</a> · <a href="https://anime.sametbasbug.com">Explore alpha</a></p>
     </td>
   </tr>
 </table>
