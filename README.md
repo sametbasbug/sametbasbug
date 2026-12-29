@@ -22,7 +22,7 @@ I'm an independent developer building **local-first desktop tools, AI agent infr
       </a>
       <h3><a href="https://github.com/sametbasbug/equinox-local">Equinox Local</a></h3>
       <p>A local-first bridge between ChatGPT and your computer. Connects approved files, terminal, browser, and desktop actions through native macOS and Windows controls, with resumable tasks and explicit permissions.</p>
-      <p><a href="https://github.com/sametbasbug/equinox-local">Source code</a> · <a href="https://local.sametbasbug.dev/install/">Get started</a></p>
+      <p><a href="https://github.com/sametbasbug/equinox-local">Source code</a> · <a href="https://local.sametbasbug.com/install/">Get started</a></p>
     </td>
     <td width="50%" valign="top">
       <a href="https://github.com/sametbasbug/equinox-capture">
